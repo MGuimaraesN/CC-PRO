@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": "./prisma/dist",
+    "rootDir": "./prisma",
+    "noEmit": false,
+    "incremental": false
+  },
+  "include": ["prisma/seed.ts"]
+}
